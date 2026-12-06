@@ -1,19 +1,19 @@
-# 당신을살릴식사 - 유튜브 건강 트렌드 TOP 10 (2026-12-05)
+# 당신을살릴식사 - 유튜브 건강 트렌드 TOP 10 (2026-12-06)
 
-- **분석 기준**: 최근 7일 업로드 전체 영상 (이전 보고 영상 120개 제외 / 최소 조회수 5,000회 / 최소 구독자 1,000명 이상 / 순수 제목 건강 키워드 검증)
+- **분석 기준**: 최근 7일 업로드 전체 영상 (이전 보고 영상 130개 제외 / 최소 조회수 5,000회 / 최소 구독자 1,000명 이상 / 순수 제목 건강 키워드 검증)
 - **포맷 비율**: 롱폼 7개 (70%) / 쇼츠 3개 (롱폼 70% 이상 필수 적용)
 - **정렬 기준**: 바이럴 지수 (조회수 ÷ 채널 구독자 수) 내림차순
 - **검색 키워드**: 혈당, 당뇨, 염증, 독소 배출, 혈관, 중년 건강, 아침 공복, 면역력, 지방간, 장 건강
 
 | 순위 | 바이럴 지수 | 포맷(길이) | 제목 | 채널명 | 조회수 | 구독자 수 | 업로드일 | 키워드 |
 | :---: | :---: | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
-| 1 | **15.40배** | 쇼츠 (1:00) | [🌸오늘의 피로는 신나게  털어내고😃 💕 #중년운동 #건강한중년 #중년건강 #저녁운동 #시니어운동](https://www.youtube.com/watch?v=gFk6sfpbpRg) | [서희쌤운동](https://www.youtube.com/channel/UCcq9M9L2_iqnfjSXDY4XmHA) | 138,793 | 9,010 | 2026-11-29 | 중년 건강 |
-| 2 | **14.24배** | 쇼츠 (0:06) | [걷기만 하지 마세요! 집에서 쉽게 하는 혈관 건강 운동 7가지 #혈관건강 #운동습관 #실내운동 #시니어건강 #중년건강](https://www.youtube.com/watch?v=N2_8Zqv9Kyk) | [인생백서TV](https://www.youtube.com/channel/UC36NmLtvqoy7DuvO0KGjJ6w) | 29,770 | 2,090 | 2026-11-30 | 혈관 |
-| 3 | **14.23배** | 쇼츠 (0:23) | [딸이 이곳만 오면 혈당이 떨어진다는 엄마](https://www.youtube.com/watch?v=YHvJSHu6BTI) | [밈튜브](https://www.youtube.com/channel/UCsYawrVV5k_AbW3o0GXbHGg) | 3,812,414 | 268,000 | 2026-11-29 | 혈당 |
-| 4 | **3.18배** | 롱폼 (1:39) | [벽을 통한 체력과 면역력 강화 루틴](https://www.youtube.com/watch?v=DHw8hTyTpso) | [Thanhbui.Dr85](https://www.youtube.com/channel/UCcQ8EZznD3iN6zvHoLjO0xg) | 6,368 | 2,000 | 2026-12-03 | 면역력 |
-| 5 | **3.07배** | 롱폼 (1:34) | [이호선이 말하는 "친구는 혈관이다"](https://www.youtube.com/watch?v=E-Hc6rKSY8o) | [사부작](https://www.youtube.com/channel/UC7WAz4aQtY-_5UrSqqvxGrw) | 32,558 | 10,600 | 2026-12-04 | 혈관 |
-| 6 | **2.81배** | 롱폼 (1:03:50) | [돈키호테박서흥 라이브 스트리밍 중 11월 5일 아침 공복운동 소통 ](https://www.youtube.com/watch?v=RJ7RKJ1F1HU) | [돈키호테박서흥](https://www.youtube.com/channel/UCOSvlw3JVFZzl00NlQsR8BQ) | 168,562 | 60,000 | 2026-12-04 | 아침 공복 |
-| 7 | **2.09배** | 롱폼 (13:02) | [비타민c 메가도스,4년넘게 해본 솔직한 후기(염증수치,신장 검사 공개)](https://www.youtube.com/watch?v=XUxrpOcbBe8) | [자가면역 질환 극복하기:면역코치](https://www.youtube.com/channel/UCdm5-115orps8mpNUWZMUZw) | 40,304 | 19,300 | 2026-12-03 | 염증 |
-| 8 | **1.29배** | 롱폼 (11:39) | [하버드·카이스트가 밝힌 치매 독소 배출법! 아침 기상 직후 '이것'만 하세요! 밤새 쌓인 뇌독소 싹 빠집니다](https://www.youtube.com/watch?v=I-Uzs3ZkvmI) | [한손원 이원장 따라하기](https://www.youtube.com/channel/UCCV9XPuBetRmdM9RTKch85A) | 9,631 | 7,440 | 2026-12-01 | 독소 배출 |
-| 9 | **0.93배** | 롱폼 (6:21) | [고강도러닝 vs 산책 vs 슬로우러닝, 혈당 승자는? \| 혈당실험실+ EP.12](https://www.youtube.com/watch?v=JFWok38PpEM) | [당곰약사 혈당TV](https://www.youtube.com/channel/UC41E2hhK74OKHNLay-lcovQ) | 39,543 | 42,600 | 2026-11-28 | 혈당 |
-| 10 | **0.92배** | 롱폼 (2:26) | [나이 들수록 아침공복에 꼭 먹어야 할 음식 5가지 #아침식사 #아침공복 #삶은계란 #요거트 #변비 #뼈건강 #단백질](https://www.youtube.com/watch?v=tE-H9fpB2xk) | [바른건강연구소](https://www.youtube.com/channel/UCCPUA0lVkO8I0A1pTXAE1SQ) | 26,548 | 28,800 | 2026-12-04 | 아침 공복 |
+| 1 | **156.31배** | 쇼츠 (0:11) | [면역력 심각해 보이는 원이 상태](https://www.youtube.com/watch?v=JQmG0phegmk) | [붐업추](https://www.youtube.com/channel/UCTMwffXJZo1oHANOpL6Bfxg) | 1,969,560 | 12,600 | 2026-12-05 | 면역력 |
+| 2 | **22.18배** | 쇼츠 (0:30) | [108세 할머니가 평생 몰래 챙겨 먹은 음식 3가지 #건강정보 #장수비결 #장건강](https://www.youtube.com/watch?v=rxHaOwlLcC8) | [가벼오늘](https://www.youtube.com/channel/UC_7UBiB6N6jFXG9MI3FFiDg) | 199,861 | 9,010 | 2026-12-04 | 장 건강 |
+| 3 | **14.12배** | 쇼츠 (0:06) | [건강하게 오래 사는 사람들의 일상 속 운동 습관 10가지 동습관 #건강습관 #생활습관 #시니어건강 #중년건강](https://www.youtube.com/watch?v=Ai8fNKiM6Yk) | [인생백서TV](https://www.youtube.com/channel/UC36NmLtvqoy7DuvO0KGjJ6w) | 30,789 | 2,180 | 2026-12-02 | 중년 건강 |
+| 4 | **4.81배** | 롱폼 (2:40) | [폐 지켜 주는 의외의 음식 3가지 #시니어건강 #건강정보](https://www.youtube.com/watch?v=bXfsmQgpD0c) | [진시황의 밥상](https://www.youtube.com/channel/UCAVgWjIWHTUP-zF_LMwfa3w) | 35,034 | 7,290 | 2026-12-04 | 중년 건강 |
+| 5 | **2.37배** | 롱폼 (1:03:00) | [돈키호테박서흥 라이브 스트리밍 중 11월 6일 아침 공복운동 소통 ](https://www.youtube.com/watch?v=k3VRbiS0gr8) | [돈키호테박서흥](https://www.youtube.com/channel/UCOSvlw3JVFZzl00NlQsR8BQ) | 142,603 | 60,100 | 2026-12-05 | 아침 공복 |
+| 6 | **2.23배** | 롱폼 (1:38:25) | [62살 32 키로 감량 죽어가던 몸을살려 준 염증 제거 식사](https://www.youtube.com/watch?v=9So2v6za6zM) | [ 아름다운도연(시니어재활홈트)](https://www.youtube.com/channel/UCUay5bZwGhg3QDzibJuJ9vg) | 18,663 | 8,380 | 2026-12-05 | 염증 |
+| 7 | **1.84배** | 롱폼 (1:24:33) | [65세 이상 남성분들 주목! 들깨 가루와 들기름: 혈관 탄력을 2.7배 높이는 진짜 비결 \| 나이 듦의 즐거움 \| #노년의기쁨,](https://www.youtube.com/watch?v=dPJ3NVhR5ek) | [노년의 기쁨](https://www.youtube.com/channel/UCEYgWyCUD3AAffAHgpdEpgA) | 9,179 | 4,990 | 2026-11-29 | 혈관 |
+| 8 | **1.22배** | 롱폼 (2:05) | [빵 대신 이것! 아침 공복에 먹으면 혈당 스파이크 막아 주는 음식 4가지](https://www.youtube.com/watch?v=NbF9Qi1WmPE) | [뇌전류](https://www.youtube.com/channel/UC7PzN92LQIdqyoNcWG1nyvQ) | 6,828 | 5,580 | 2026-12-03 | 아침 공복 |
+| 9 | **0.80배** | 롱폼 (9:31) | ["의사들은 안 알려줘요" 혈당, 뱃살 싹 잡는 아침공복 최고의 음식 '5가지' \| 조승우 한약사 강의 2부](https://www.youtube.com/watch?v=wvuoCJ44oko) | [배움의맛](https://www.youtube.com/channel/UCvU4QTtCKwsFf9T3Cw5Tr_w) | 5,449 | 6,800 | 2026-12-04 | 아침 공복 |
+| 10 | **0.77배** | 롱폼 (2:32) | ["슬로우러닝” 혈당실험 [당곰약사 혈당실험실]](https://www.youtube.com/watch?v=5ygjKhtijK4) | [당곰약사 혈당TV](https://www.youtube.com/channel/UC41E2hhK74OKHNLay-lcovQ) | 32,780 | 42,700 | 2026-12-01 | 혈당 |
