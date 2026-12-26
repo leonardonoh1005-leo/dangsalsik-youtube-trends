@@ -1,19 +1,19 @@
-# 당신을살릴식사 - 유튜브 건강 트렌드 TOP 10 (2026-12-25)
+# 당신을살릴식사 - 유튜브 건강 트렌드 TOP 10 (2026-12-26)
 
-- **분석 기준**: 최근 7일 업로드 전체 영상 (이전 보고 영상 310개 제외 / 최소 조회수 5,000회 / 최소 구독자 1,000명 이상 / 순수 제목 건강 키워드 검증)
+- **분석 기준**: 최근 7일 업로드 전체 영상 (이전 보고 영상 320개 제외 / 최소 조회수 5,000회 / 최소 구독자 1,000명 이상 / 순수 제목 건강 키워드 검증)
 - **포맷 비율**: 롱폼 7개 (70%) / 쇼츠 3개 (롱폼 70% 이상 필수 적용)
 - **정렬 기준**: 바이럴 지수 (조회수 ÷ 채널 구독자 수) 내림차순
 - **검색 키워드**: 혈당, 당뇨, 염증, 독소 배출, 혈관, 중년 건강, 아침 공복, 면역력, 지방간, 장 건강
 
 | 순위 | 바이럴 지수 | 포맷(길이) | 제목 | 채널명 | 조회수 | 구독자 수 | 업로드일 | 키워드 |
 | :---: | :---: | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
-| 1 | **22.84배** | 쇼츠 (0:16) | [매일 마시는 커피, 이렇게 드시고 계신가요? 커피를 건강하게 즐기는 방법 10가지! #커피상식 #커피건강 #카페인 #건강습관 #오래봄](https://www.youtube.com/watch?v=blSUYfKRoqo) | [OREBOM](https://www.youtube.com/channel/UC7PcSj0x3yxzkGYbrFX-NzA) | 38,145 | 1,670 | 2026-12-23 | 중년 건강 |
-| 2 | **19.97배** | 쇼츠 (0:10) | [몸에 염증 많은 사람들 공통 습관 TOP 7](https://www.youtube.com/watch?v=EdypxLVeTj0) | [박지연 \| 림프순환·윤곽·다이어트](https://www.youtube.com/channel/UCMJFyspuOJFONt3JU0M9vYQ) | 21,166 | 1,060 | 2026-12-23 | 염증 |
-| 3 | **9.20배** | 쇼츠 (0:08) | [이런 증상이면 혈당 재 보세요, 당뇨가 보내는 신호 10가지 #shorts](https://www.youtube.com/watch?v=d04Qai0PuiA) | [부모님 생활백과](https://www.youtube.com/channel/UCr8LmefzSLPog4x7Y4lgXtg) | 19,047 | 2,070 | 2026-12-23 | 당뇨 |
-| 4 | **5.94배** | 롱폼 (34:44) | [굳어가는 혈관을 지키는 놀라운 비밀! 60대부터 꼭 실천해야 할 30분의 기적 \| 과학다큐](https://www.youtube.com/watch?v=hept1GNxkBo) | [ 과학다큐 미스터리](https://www.youtube.com/channel/UCBBxGycdhXh2LJ4n5ejpYig) | 7,247 | 1,220 | 2026-12-23 | 혈관 |
-| 5 | **4.58배** | 롱폼 (1:08) | [1월부터 동네병원 ‘이것’ 모르고 당뇨 고혈압 진료보면 진료비 폭탄 맞아요!!](https://www.youtube.com/watch?v=D2g_xWHdHhw) | [내 권리 찾기](https://www.youtube.com/channel/UCxWnce3gMppFr5MmHb1n3ag) | 111,738 | 24,400 | 2026-12-23 | 당뇨 |
-| 6 | **2.32배** | 롱폼 (1:01) | [겨울이면 꼭 먹어야 할 면역력 최강음식3가지 #건강정보 #면역력 #시니어건강](https://www.youtube.com/watch?v=k6ax729tuOc) | [모나리자뜨락♡금2시](https://www.youtube.com/channel/UCikZlwVwc5rQcJtr57SEqew) | 223,450 | 96,500 | 2026-12-21 | 면역력 |
-| 7 | **2.28배** | 롱폼 (8:56) | [당화혈색소, 이렇게 해야 떨어집니다 (혈당 오르락내리락 하는 분들 필수 시청!)](https://www.youtube.com/watch?v=Zb7KeNMInPQ) | [한수 배우는 당뇨](https://www.youtube.com/channel/UC8diWgYVzWZCem3EV01HWeA) | 42,548 | 18,700 | 2026-12-23 | 혈당 |
-| 8 | **1.64배** | 롱폼 (31:07) | [키위는 잊으세요! 60세 이후 혈관을 살리는 64배 노화 방지 톱 10 식품 - 전 세계 최신 연구에 의해 밝혀짐](https://www.youtube.com/watch?v=bWzQpk9d0Hs) | [지식의 우주](https://www.youtube.com/channel/UC0m1DnvbgWiSsNVNWyUgxVg) | 8,905 | 5,440 | 2026-12-21 | 혈관 |
-| 9 | **1.39배** | 롱폼 (1:38) | ["유자차” 혈당실험 [당곰약사 혈당실험실]](https://www.youtube.com/watch?v=NYvS09sT-2I) | [당곰약사 혈당TV](https://www.youtube.com/channel/UC41E2hhK74OKHNLay-lcovQ) | 61,453 | 44,300 | 2026-12-22 | 혈당 |
-| 10 | **1.14배** | 롱폼 (24:58) | [70대 먹방 꿈나무와 짜파게티 좀 씹었습니다 (ft.혈당 스파이크)](https://www.youtube.com/watch?v=VAQXeMYY44o) | [미자네 주막](https://www.youtube.com/channel/UCZ44GU2zsYCdWqzJ-a3Lo-g) | 741,546 | 650,000 | 2026-12-23 | 혈당 |
+| 1 | **95.91배** | 쇼츠 (0:39) | [먹는 비타민C, 암 예방에 진짜 효과 있을까?](https://www.youtube.com/watch?v=gLzCwReE6BM) | [150세](https://www.youtube.com/channel/UCgOXoj7EkJnw05ncPVAB0hQ) | 99,746 | 1,040 | 2026-12-21 | 면역력 |
+| 2 | **24.75배** | 쇼츠 (0:06) | [한의사가 입에 침이마르게 권하는 10가지 #건강습관 #5060건강 #중년건강](https://www.youtube.com/watch?v=XSZOZ2Legqw) | [꿀팁쏙쏙](https://www.youtube.com/channel/UCxcQ3NcqvbSEtkP9B4FJtMg) | 264,805 | 10,700 | 2026-12-24 | 중년 건강 |
+| 3 | **15.80배** | 쇼츠 (0:16) | [같은 음식을 먹어도 혈당은 다를 수 있습니다! 혈당 덜 오르게 먹는 법 10가지! #혈당관리 #혈당스파이크 #당뇨관리 #건강한식습관 #오래봄](https://www.youtube.com/watch?v=Av5OGfzu0PE) | [OREBOM](https://www.youtube.com/channel/UC7PcSj0x3yxzkGYbrFX-NzA) | 27,338 | 1,730 | 2026-12-24 | 혈당 |
+| 4 | **10.93배** | 롱폼 (4:35) | [염증 걱정없는 채소찜 피로가 사라지고 피부가 맑아져요 만성 염증관리 최고의 식단](https://www.youtube.com/watch?v=idIYK-vRN_Y) | [염증리셋 \| 몸이 가벼워지는 시간](https://www.youtube.com/channel/UC-OwsFlJj5UQwPFduPvNGxw) | 36,505 | 3,340 | 2026-12-25 | 염증 |
+| 5 | **5.12배** | 롱폼 (44:51) | [검은콩과 절대 함께 먹지 마세요! 혈관과 신장을 위협하는 최악의 상극 음식 4가지 \| 60대 필수 시청 \| 이시형 박사](https://www.youtube.com/watch?v=2KLXnIERViY) | [이시형의 인생수업](https://www.youtube.com/channel/UCYSoBNzoeqVHjrqps-H78Sg) | 6,652 | 1,300 | 2026-12-23 | 혈관 |
+| 6 | **3.43배** | 롱폼 (2:37) | [요즘 같이 쌀쌀할 땐 이 밥상이 보약입니다 면역력에 좋은 무와 버섯 듬뿍 "속 편하고 영양가득한 초간단 솥밥](https://www.youtube.com/watch?v=67cbqjdYMHs) | [쿠킹옥 Cooking OK Korean food](https://www.youtube.com/channel/UC-XkCOyHVxyyzvqeEUDHN3Q) | 299,086 | 87,300 | 2026-12-24 | 면역력 |
+| 7 | **2.93배** | 롱폼 (35:34) | [아침 삶은 계란, '이것'과 같이 먹으면 콩팥 다 망가집니다! 혈관 막는 최악의 궁합 vs 살리는 보약 3가지](https://www.youtube.com/watch?v=oggBSuQX4wI) | [활력백세 TV](https://www.youtube.com/channel/UCm1P0F2gog7y7H9TWl4mOtg) | 46,354 | 15,800 | 2026-12-25 | 혈관 |
+| 8 | **2.55배** | 롱폼 (1:27) | [70세 이후에 매일 꼭 먹어야 할 보약 음식 3가지](https://www.youtube.com/watch?v=nl16_z0RoVI) | [건강신호등](https://www.youtube.com/channel/UCqq5QFccCkLy4mzyJCv5D1Q) | 109,495 | 43,000 | 2026-12-20 | 장 건강 |
+| 9 | **2.10배** | 롱폼 (31:39) | ["고지혈증에 직빵입니다" 기름 범벅된 혈관 약없이 싹! 씻는 방법 \| 이정표 원장 강의 풀버전](https://www.youtube.com/watch?v=i-nh0gOXdN8) | [배움의맛](https://www.youtube.com/channel/UCvU4QTtCKwsFf9T3Cw5Tr_w) | 20,667 | 9,860 | 2026-12-25 | 혈관 |
+| 10 | **1.63배** | 롱폼 (2:20) | [대추 절대 이렇게 드시면 안됩니다. 겨울에 꼭 먹어야 할 면역 음식 3가지 #건강정보 #시니어건강 #건강](https://www.youtube.com/watch?v=8G78-BvUbok) | [정보인사이트](https://www.youtube.com/channel/UCtt7hI-pnPnBnoIbbXSVRBQ) | 26,356 | 16,200 | 2026-12-24 | 면역력 |
