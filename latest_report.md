@@ -1,19 +1,19 @@
-# 당신을살릴식사 - 유튜브 건강 트렌드 TOP 10 (2026-12-27)
+# 당신을살릴식사 - 유튜브 건강 트렌드 TOP 10 (2026-12-28)
 
-- **분석 기준**: 최근 7일 업로드 전체 영상 (이전 보고 영상 330개 제외 / 최소 조회수 5,000회 / 최소 구독자 1,000명 이상 / 순수 제목 건강 키워드 검증)
+- **분석 기준**: 최근 7일 업로드 전체 영상 (이전 보고 영상 340개 제외 / 최소 조회수 5,000회 / 최소 구독자 1,000명 이상 / 순수 제목 건강 키워드 검증)
 - **포맷 비율**: 롱폼 7개 (70%) / 쇼츠 3개 (롱폼 70% 이상 필수 적용)
 - **정렬 기준**: 바이럴 지수 (조회수 ÷ 채널 구독자 수) 내림차순
 - **검색 키워드**: 혈당, 당뇨, 염증, 독소 배출, 혈관, 중년 건강, 아침 공복, 면역력, 지방간, 장 건강
 
 | 순위 | 바이럴 지수 | 포맷(길이) | 제목 | 채널명 | 조회수 | 구독자 수 | 업로드일 | 키워드 |
 | :---: | :---: | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
-| 1 | **116.23배** | 쇼츠 (0:28) | [설거지 끝? 앉기전 3동작! 혈당 챙겨요](https://www.youtube.com/watch?v=b3m_xsNDALs) | [규리플로우](https://www.youtube.com/channel/UCELa_07B00M6T_HEOb53qlg) | 116,231 | 1,000 | 2026-12-25 | 혈당 |
-| 2 | **33.23배** | 롱폼 (2:37) | [의사들도 주목하는혈당과 근육을 생각한 저녁식사 5가지!! #60대건강 #시니어건강 #건강한중년](https://www.youtube.com/watch?v=_XbAM7grXUs) | [건강만세톡톡](https://www.youtube.com/channel/UCIGkWGm-DmbckPyQ56vLFOg) | 33,894 | 1,020 | 2026-12-22 | 혈당 |
-| 3 | **16.59배** | 쇼츠 (0:06) | [숨차면 나이 탓하죠? — 폐 지키는 습관 11가지](https://www.youtube.com/watch?v=tyMi4jHB9A4) | [경제톡](https://www.youtube.com/channel/UC3mx3FL6DyvyuRspk0znZqw) | 22,398 | 1,350 | 2026-12-25 | 중년 건강 |
-| 4 | **13.24배** | 쇼츠 (0:45) | [영양제는 오래살려고 먹는게 아니야!](https://www.youtube.com/watch?v=MBuSXqjemF8) | [내맘쏘옥](https://www.youtube.com/channel/UC-CCOpeexe1fRE7CCb97GoA) | 63,948 | 4,830 | 2026-12-22 | 면역력 |
-| 5 | **12.75배** | 롱폼 (18:43) | [대봉감 '이것'만 기억하세요! 당뇨, 신장 걱정 없이 드시는 법!ㅣ홍시, 곶감](https://www.youtube.com/watch?v=m2GTp3VPexw) | [백세영양상담소](https://www.youtube.com/channel/UCZCXScf1TpHeif_LbU9oz7Q) | 20,149 | 1,580 | 2026-12-24 | 당뇨 |
-| 6 | **2.62배** | 롱폼 (1:58) | [나이가 들면 혈관에 먹으면 좋은 음식 7가지](https://www.youtube.com/watch?v=lj_ATmAQ_ug) | [썰 it's](https://www.youtube.com/channel/UCYGKEzpcM1nFaxwenLfTl7A) | 5,441 | 2,080 | 2026-12-26 | 혈관 |
-| 7 | **2.27배** | 롱폼 (2:35) | [방울토마토도 혈당 올린다! 당뇨에 좋은 최고의 간식 3가지! #당뇨간식 #혈당관리 #장수비결](https://www.youtube.com/watch?v=i62YH8Xy3_I) | [건강인생지혜](https://www.youtube.com/channel/UCS3tjBR5DDGzfs8JhhRyZuQ) | 41,953 | 18,500 | 2026-12-25 | 당뇨, 혈당 |
-| 8 | **2.14배** | 롱폼 (7:32) | [혈당이 높다면 비타민C와 무조건 함께 드셔야 할 이것 (당뇨 영양제, 혈당 영양제)](https://www.youtube.com/watch?v=P6YmhzL5KHI) | [탱크약사](https://www.youtube.com/channel/UCnHz9L-dDd_snUdOoHnq_4Q) | 206,137 | 96,500 | 2026-12-25 | 혈당 |
-| 9 | **1.30배** | 롱폼 (2:29) | [사과만 드시면 손해, 꼭 곁들일 음식 3가지 #시니어건강 #건강정보](https://www.youtube.com/watch?v=PHEp1XlJrdc) | [진시황의 밥상](https://www.youtube.com/channel/UCAVgWjIWHTUP-zF_LMwfa3w) | 23,083 | 17,700 | 2026-12-24 | 중년 건강 |
-| 10 | **1.10배** | 롱폼 (1:14) | [물만두(비비고)10개의 혈당변화 실험](https://www.youtube.com/watch?v=sbRM8dhdpoY) | [대백이엄마 인생후반일기](https://www.youtube.com/channel/UC1tNxR1xmcyItr_-1lsJ0hQ) | 20,620 | 18,800 | 2026-12-20 | 혈당 |
+| 1 | **29.40배** | 쇼츠 (0:16) | [🚨혈당 걱정될 때 메뉴만 바꿔도 달라집니다](https://www.youtube.com/watch?v=WGfW_3mnIaA) | [건강노트 ](https://www.youtube.com/channel/UCI6lYPHTbZYT4hYoJBJrJsw) | 29,690 | 1,010 | 2026-12-22 | 혈당 |
+| 2 | **29.38배** | 쇼츠 (0:41) | [잠잘 때 체내 청소와 지방 연소가 일어나는 골든타임을 지키는 법부터, 술 마신 다음 날 붓기와 독소를 정리하는 이모란 원장의 실전 루틴을 담았습니다! 🌙✨](https://www.youtube.com/watch?v=YhY--pl2GF8) | [핫셀럽픽](https://www.youtube.com/channel/UCTyP9Qb9qAdPtGTi2T42fhQ) | 49,072 | 1,670 | 2026-12-24 | 독소 배출 |
+| 3 | **23.91배** | 쇼츠 (0:05) | [무심코 먹었다가 혈당 치솟는 겨울 간식 10가지 #혈당관리 #당뇨관리](https://www.youtube.com/watch?v=xYRhOkKvvoc) | [건강노트 ](https://www.youtube.com/channel/UCI6lYPHTbZYT4hYoJBJrJsw) | 24,152 | 1,010 | 2026-12-21 | 당뇨 |
+| 4 | **17.02배** | 롱폼 (4:48:15) | [63살-32키로다이어트 죽어가턴몸 살려 준 염증 치료 식사 함께 해요](https://www.youtube.com/watch?v=XBT3wPTLb0A) | [ 아름다운도연(시니어재활홈트)](https://www.youtube.com/channel/UCUay5bZwGhg3QDzibJuJ9vg) | 149,936 | 8,810 | 2026-12-27 | 염증 |
+| 5 | **2.37배** | 롱폼 (5:05) | [염증은 안 생기는데 수술이 까다롭다?](https://www.youtube.com/watch?v=oGfB99s2cnA) | [예사부_예진성형외과 ](https://www.youtube.com/channel/UCOKYOa2DMjsslizH3aSXlig) | 5,386 | 2,270 | 2026-12-21 | 염증 |
+| 6 | **1.80배** | 롱폼 (2:33) | [식빵 절대 이렇게 먹으면 안됩니다. 당뇨에 가장 안 좋은 빵 먹는 습관 3가지 #건강정보 #시니어건강 #건강](https://www.youtube.com/watch?v=If37bJxHnlI) | [정보인사이트](https://www.youtube.com/channel/UCtt7hI-pnPnBnoIbbXSVRBQ) | 30,717 | 17,100 | 2026-12-26 | 당뇨 |
+| 7 | **1.47배** | 롱폼 (2:35) | [혈관 맑게 해주는 한국 전통 반찬 3가지 #양배추 #미역 #곱창김 #반찬](https://www.youtube.com/watch?v=8KDAgkIUgJM) | [바른건강연구소](https://www.youtube.com/channel/UCCPUA0lVkO8I0A1pTXAE1SQ) | 67,488 | 45,900 | 2026-12-26 | 혈관 |
+| 8 | **1.05배** | 롱폼 (2:34) | [노화 속도 감소하는 의외의 음식 4가지 #시니어건강 #건강정보](https://www.youtube.com/watch?v=zW9lBh3N8oU) | [진시황의 밥상](https://www.youtube.com/channel/UCAVgWjIWHTUP-zF_LMwfa3w) | 20,231 | 19,200 | 2026-12-22 | 중년 건강 |
+| 9 | **0.97배** | 롱폼 (2:31) | [몸속 염증 가라앉히는 4가지 최고의 반찬  #염증관리 #토마토 #호두 #양파 #고등어구이](https://www.youtube.com/watch?v=A0zuOQYpn74) | [바른건강연구소](https://www.youtube.com/channel/UCCPUA0lVkO8I0A1pTXAE1SQ) | 44,506 | 45,900 | 2026-12-24 | 염증 |
+| 10 | **0.96배** | 롱폼 (2:26) | [당뇨인이라면 식사할 때 4가지 기억하세요!](https://www.youtube.com/watch?v=Tehom9_X2VQ) | [한수 배우는 당뇨](https://www.youtube.com/channel/UC8diWgYVzWZCem3EV01HWeA) | 18,183 | 18,900 | 2026-12-24 | 당뇨 |
